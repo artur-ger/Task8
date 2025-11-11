@@ -1,0 +1,12 @@
+[
+    {
+        "last_name": "Чепурных",
+        "first_name": "Артур",
+        "birth_date": "2025-11-11",
+        "phone_number": "+927752591925",
+        "email": "user@example.com",
+        "reason": "нет доступа к сети",
+        "discovery_datetime": "2025-11-11 06:03:27.668000+00:00",
+        "reasons": []
+    }
+]
